@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there I'm Akshidhaa 👋
 # 💫 About Me:
 Passionate computer science student with a strong interest in AI, machine learning, and full-stack development. I enjoy building real-world projects, solving coding problems, and continuously learning new technologies to create impactful solutions.<br>
 
