@@ -14,29 +14,21 @@ Passionate computer science student with a strong interest in AI, machine learni
 
 ---
 
-# 📊 GitHub Stats
-
-<div align="center">
-
-<!-- GitHub Stats -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=akshidhaa&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<!-- GitHub Streak -->
-<img height="180em" src="https://streak-stats.demolab.com?user=akshidhaa&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<!-- Top Languages -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshidhaa&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ---
 
-<!-- Profile Views -->
-<div align="center">
+## 📊 GitHub Stats
 
-[![Profile Views](https://komarev.com/ghpvc/?username=akshidhaa&style=for-the-badge&color=blueviolet)](https://github.com/akshidhaa)
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akshidhaa&theme=tokyonight" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=akshidhaa&theme=tokyonight&hide_border=true" />
+</p>
 
-</div>
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akshidhaa&theme=tokyonight" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akshidhaa&theme=tokyonight" />
+</p>
+
+---
+
 
